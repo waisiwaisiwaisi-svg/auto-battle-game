@@ -179,7 +179,7 @@ cd android && ./gradlew bundleRelease
   ・191種類のマギアを空き地で捕まえて、自分だけのチームに
   ・「訓練」で技の順番・条件・撃ち方を教えると、その通りに戦うオートバトル
   ・8つのギルドを巡ってタグを集め、キングエイトとキングに挑もう
-  ・アリーナでタワー・ドラフトバトル・10連戦に挑戦
+  ・アリーナでバトルタワーとドラフトバトルに挑戦
   ・オンライン対戦でレートを上げて、ブロンズからマスターを目指そう
   ・チームに入って仲間と協力、週間ランキングで競争
   ・オフラインでも1人用モードはすべて遊べます
@@ -196,7 +196,7 @@ cd android && ./gradlew bundleRelease
   - Catch 191 kinds of Magia in the Vacant Lot and build your own team
   - Use Training to teach move order, conditions and positioning - then watch them fight exactly as taught
   - Visit 8 Guilds to collect Tags, then challenge the King Eight and the King
-  - Take on the Battle Tower, Draft Battles and 10-battle runs in the Arena
+  - Take on the Battle Tower and Draft Battles in the Arena
   - Climb from Bronze to Master in online ranked battles
   - Join a Team with friends and compete on the weekly ranking
   - All single-player modes work offline
@@ -213,7 +213,7 @@ cd android && ./gradlew bundleRelease
   ・在空地捕捉191种魔机，组成属于你的队伍
   ・通过“训练”教会招式顺序、条件和走位，它们会照着你教的方式战斗
   ・巡游8个公会收集标签，挑战王者八人与王者
-  ・在竞技场挑战塔、轮抽对战与10连战
+  ・在竞技场挑战对战塔与选秀对战
   ・在线对战提升积分，从青铜一路冲向大师
   ・加入队伍与伙伴合作，在每周排行榜上竞争
   ・单人模式全部可离线游玩

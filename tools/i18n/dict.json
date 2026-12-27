@@ -4143,10 +4143,6 @@
 "Legend ×⟦0⟧, Tags ⟦1⟧/10",
 "传奇⟦0⟧次、标签 ⟦1⟧/10"
 ],
-"タグ ⟦0⟧/10・次は⟦1⟧ギルド": [
-"Tags ⟦0⟧/10, Next: ⟦1⟧ Guild",
-"标签 ⟦0⟧/10、下一个：⟦1⟧公会"
-],
 "タグがそろった！キングバトルへ": [
 "All Tags collected! On to the King Battle",
 "标签集齐了！前往王者之战"
@@ -15574,5 +15570,17 @@
 "9秒間、場に出ているマギアの素早さを反転する。回避の上がり下がりも逆になる": [
 "For 9s, flips the Speed of Magia in battle. Evasion boosts and drops are reversed too",
 "9秒内，反转场上魔机的速度。闪避的升降也会颠倒"
+],
+"タグ ⟦0⟧/⟦1⟧・次は⟦2⟧ギルド": [
+"Tags ⟦0⟧/⟦1⟧, Next: ⟦2⟧ Guild",
+"标签 ⟦0⟧/⟦1⟧、下一个：⟦2⟧公会"
+],
+"相打ち！とどめを刺した側の勝ち": [
+"Double KO! The side that landed the finishing blow wins",
+"同归于尽！打出最后一击的一方获胜"
+],
+"相打ち！判定は五分五分": [
+"Double KO! Decided by a coin flip",
+"同归于尽！以五五开判定胜负"
 ]
 }
