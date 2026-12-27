@@ -2919,14 +2919,6 @@
 "Makes the Weather Sun for 20 sec. Fire moves 1.5x, Water moves 0.5x",
 "20秒内天气变为晴天。火招式1.5倍、水招式0.5倍"
 ],
-"20秒間、天候を砂あらしにする。いわ・じめん以外は毎秒1%けずられる": [
-"Makes the Weather Sandstorm for 20 sec. All but Rock and Earth lose 1% per sec",
-"20秒内天气变为沙暴。岩和土以外每秒减少1%"
-],
-"20秒間、天候を雪にする。こおり以外は毎秒1%けずられる": [
-"Makes the Weather Snow for 20 sec. All but Ice lose 1% per sec",
-"20秒内天气变为下雪。冰以外每秒减少1%"
-],
 "おてんきだま": [
 "Otenki Dama",
 "Otenki Dama"
@@ -3058,10 +3050,6 @@
 "2秒間撃ち続けるビーム。撃った後2.5秒動けない": [
 "A beam fired for 2 sec. Can't move for 2.5 sec after",
 "持续发射2秒的光束。发射后2.5秒无法移动"
-],
-"当たるたびにもう一度転がり、だんだん強くなる（5回まで）。外すと止まる": [
-"Rolls again on each hit, getting stronger (up to 5 times). Stops on a miss",
-"每次命中就再滚一次，越来越强（最多5次）。没打中就停下"
 ],
 "わけあい": [
 "Wakeai",
@@ -7352,32 +7340,16 @@
 "，"
 ],
 "自動でステップ": [
-"auto step",
+" auto step",
 "自动闪步"
 ],
 "してかわしました！": [
 " and dodged!",
 "躲开了！"
 ],
-"かわせるかどうかは「": [
-"Whether it can dodge depends on its \"",
-"能否躲开取决于「"
-],
-"」の高さで決まります。いつもかわせるわけではありません。": [
-"\". It can't always dodge.",
-"」的高低。并不是每次都能躲开。"
-],
 "に、「": [
 ", if its \"",
 "，如果「"
-],
-"」が高いと": [
-"\" is high, it may do an ",
-"」高，就可能"
-],
-"してかわすことがあります。": [
-" and dodge.",
-"躲开。"
 ],
 "④今は訓練をしていないので、": [
 "④ It hasn't had Training yet, so it's fighting on ",
@@ -13279,14 +13251,6 @@
 "Stronger moves take longer to charge.",
 "越强的招式，蓄力时间越长。"
 ],
-"」の高さで決まります": [
-"\". It can't always dodge.",
-"」的高低。并不是每次都能躲开。"
-],
-"してかわすことがあります": [
-" and dodge.",
-"躲开。"
-],
 "で戦っています": [
 ". Auto picks moves at random, so it can't beat strong foes.",
 "模式战斗。自动模式会随便选招式，赢不了强敌。"
@@ -14242,10 +14206,6 @@
 "通報できませんでした。もう一度試してね": [
 "Couldn't report. Please try again.",
 "举报失败。请再试一次。"
-],
-"」の高さで決まります。いつもかわせるわけではありません": [
-"\". It can't always dodge.",
-"」的高低。并不是每次都能躲开。"
 ],
 "で戦っています。お任せでは技を適当に選ぶので、強い相手には勝てません": [
 ". Auto picks moves at random, so it can't beat strong foes.",
@@ -15590,5 +15550,29 @@
 "3秒ごとに最大HPの1/24のダメージ。回復量が半分になる。機械の種族はならない。": [
 "Damage of 1/24 max HP every 3s. Healing received is halved. Machine race is immune.",
 "每3秒受到最大HP 1/24的伤害。受到的回复量减半。机械种族不会中毒。"
+],
+"20秒間、天候を砂あらしにする。土以外は毎秒1%けずられる": [
+"Makes the Weather Sandstorm for 20 sec. All but Earth lose 1% per sec",
+"20秒内天气变为沙暴。土以外每秒减少1%"
+],
+"20秒間、天候を雪にする。水以外は毎秒1%けずられる": [
+"Makes the Weather Snow for 20 sec. All but Water lose 1% per sec",
+"20秒内天气变为下雪。水以外每秒减少1%"
+],
+"どのマギアも10%の確率でかわせます。いつもかわせるわけではありません。": [
+"Every Magia has a 10% chance to dodge, so it won't always work.",
+"每个魔机都有10%的几率躲开，并不是每次都能躲开。"
+],
+"に、たまに": [
+", it sometimes does an",
+"，偶尔会"
+],
+"してかわします。": [
+" and dodges.",
+"躲开。"
+],
+"9秒間、場に出ているマギアの素早さを反転する。回避の上がり下がりも逆になる": [
+"For 9s, flips the Speed of Magia in battle. Evasion boosts and drops are reversed too",
+"9秒内，反转场上魔机的速度。闪避的升降也会颠倒"
 ]
 }
