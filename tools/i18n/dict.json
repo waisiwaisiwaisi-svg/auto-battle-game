@@ -9460,12 +9460,12 @@
 "（近战、突进）招式击中"
 ],
 "ためて光っている": [
-"charging and glowing",
+" charging and glowing",
 "正在蓄力发光"
 ],
-"相手に当てるとキャンセルできる（ためている間は他の技では止まらない）。": [
-" (other moves can't stop a charge).",
-"的对手，就能打断其招式（蓄力期间其他招式无法打断）。"
+"相手に当てるとキャンセルできる（弾・ビームなどをためている間は、とっしんでしか止まらない）。ただし、作戦が「どっしり」の相手は威力70以下のとっしんでは止まらず、「がんがん」の相手は威力70以下の弾では止まらない。": [
+" (while it charges a shot, beam or similar move, only a Dash can stop it). However, a foe on the \"Steady\" plan isn't stopped by Dash moves of power 70 or less, and a foe on the \"Rush\" plan isn't stopped by shots of power 70 or less.",
+"的对手，就能打断其招式（对手蓄力弹、光束等招式时，只有突进能打断）。但是，作战为「稳守」的对手不会被威力70以下的突进打断，作战为「猛攻」的对手不会被威力70以下的弹打断。"
 ],
 "は弾・ビーム・はんいを1回打ち消す（とっしんには割られる）。": [
 " blocks one projectile, beam, or area attack (but breaks against a Dash).",
