@@ -127,16 +127,17 @@ if (ok) {
     const myKey = myTab + '-' + (++roomSeq);   // へやごとに ちがう キー（おなじ あいことばに すぐ はいりなおしても、まえの へやの leave が あたらしい ほうを けさない）
     let me = {}, peersSnap = Object.freeze([]), joinedOnce = false, dead = false;
     const handlers = new Set(), peerObj = new Map(), roomRef = ref(rt, 'rooms/' + clean(name));
-    let myRef = null, unsubVal = null, unsubConn = null, sendT = null, lastSent = 0, inflight = false, pending = false, online = true;
+    let myRef = null, unsubVal = null, unsubConn = null, unsubSkew = null, sendT = null, lastSent = 0, inflight = false, pending = false, online = true;
     let offAt = 0, offEnd = 0, offLen = 0;   // じぶんの つうしんが きれて いた じかん（.info/connected）
     let cleaned = false;
-    const cleanup = () => { if (unsubVal) unsubVal(); if (unsubConn) unsubConn(); unsubVal = unsubConn = null; if (myRef && !cleaned) { cleaned = true; rtRemove(myRef).catch(() => { }); } };
+    const cleanup = () => { if (unsubVal) unsubVal(); if (unsubConn) unsubConn(); if (unsubSkew) unsubSkew(); unsubVal = unsubConn = unsubSkew = null; if (myRef && !cleaned) { cleaned = true; rtRemove(myRef).catch(() => { }); } };
     const start = (async () => {
       const u = await getReady(); if (!u) throw { code: 'unavailable' };
       if (dead) return; myRef = ref(rt, `rooms/${clean(name)}/${myKey}`);
       await onDisconnect(myRef).remove(); if (dead) { cleanup(); return; }
       // きれて つながりなおすと onDisconnect は きえる：かけなおして、じぶんの presence も かきなおす（とじても のこる ゴーストを ださない）
       let was = null;
+      unsubSkew = onValue(ref(rt, '.info/serverTimeOffset'), (s) => { if (window.PMA_APP) window.PMA_APP.skew = Math.round(s.val() || 0); });   // サーバーの じこくとの ずれ（ランクの かきこみに つかう）
       unsubConn = onValue(ref(rt, '.info/connected'), (s) => { const c = s.val() === true; online = c; if (!c) { if (!offAt) offAt = Date.now(); } else if (offAt) { offLen = Date.now() - offAt; offEnd = Date.now(); offAt = 0; } if (dead) return;
         if (c && was === false) { onDisconnect(myRef).remove().catch(() => { }); if (lastSent || pending) { pending = false; flush().catch(() => { }); } }
         was = c; });
@@ -187,6 +188,7 @@ if (ok) {
       },
       peers: () => peersSnap,
       offRecent: (min, within) => { const now = Date.now(); return (!!offAt && now - offAt > min) || (offLen > min && now - offEnd < within); },   // じぶんが さいきん きれて いたか
+      lag: () => (inflight ? Date.now() - lastSent : 0),   // おくった ものが まだ とどいて いない じかん（ミリびょう）
       onPeers: (fn, err) => {
         const h = { fn, err }; handlers.add(h);
         start.then(() => { if (joinedOnce && handlers.has(h)) setTimeout(() => handlers.has(h) && fn({ peers: peersSnap, joined: peersSnap, left: [], updated: [] }), 0); })

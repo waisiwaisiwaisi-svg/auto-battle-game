@@ -5895,6 +5895,14 @@
 "Guard!",
 "防御！"
 ],
+"技を止めた！": [
+"Move stopped!",
+"打断了招式！"
+],
+"交代のスキ！": [
+"Hit on the switch!",
+"抓住了替换破绽！"
+],
 "シェルを割った！": [
 "Shell broken!",
 "打破了壳！"
@@ -9460,12 +9468,12 @@
 "（近战、突进）招式击中"
 ],
 "ためて光っている": [
-"charging and glowing",
+" charging and glowing",
 "正在蓄力发光"
 ],
-"相手に当てるとキャンセルできる（ためている間は他の技では止まらない）。": [
-" (other moves can't stop a charge).",
-"的对手，就能打断其招式（蓄力期间其他招式无法打断）。"
+"相手に当てるとキャンセルできる（弾・ビームなどをためている間は、とっしんでしか止まらない）。ただし、どっしりの相手は威力70以下のとっしんでは止まらず、がんがんの相手は威力70以下の弾では止まらない。": [
+" (while it charges a shot, beam or similar move, only a Dash can stop it). However, a foe on the \"Steady\" plan isn't stopped by Dash moves of power 70 or less, and a foe on the \"Rush\" plan isn't stopped by shots of power 70 or less.",
+"的对手，就能打断其招式（对手蓄力弹、光束等招式时，只有突进能打断）。但是，稳守的对手不会被威力70以下的突进打断，猛攻的对手不会被威力70以下的弹打断。"
 ],
 "は弾・ビーム・はんいを1回打ち消す（とっしんには割られる）。": [
 " blocks one projectile, beam, or area attack (but breaks against a Dash).",
@@ -12789,7 +12797,7 @@
 ],
 "相手のHPが減っているほど強い（最大3倍）": [
 "Stronger the lower the foe's HP (up to 3x). A KO resets the Cooldown",
-"对手HP越少越强。打倒对手后冷却立即恢复"
+"对手HP越少越强（最高3倍）。打倒对手后冷却立即恢复"
 ],
 "追いかけるお札。当たると3秒間技が出せない": [
 "A chasing charm paper. On hit, the foe can't use moves for 3 sec",
@@ -12809,7 +12817,7 @@
 ],
 "当たるたびにもう一度転がり、だんだん強くなる（5回まで）": [
 "Rolls again on each hit, getting stronger (up to 5 times). Stops on a miss",
-"每次命中就再滚一次，越来越强。没打中就停下"
+"每次命中就再滚一次，越来越强（最多5次）。没打中就停下"
 ],
 "おそいが固く、ふき飛びにくい": [
 "Slow but tough and hard to knock back. Hits hard",
@@ -12873,15 +12881,15 @@
 ],
 "技を撃たないときは近い距離（〜150）を保つ": [
 "When not attacking, stays close (〜150). Rarely hides",
-"不出招时保持近距离。几乎不躲藏"
+"不出招时保持近距离（〜150）。几乎不躲藏"
 ],
 "技を撃たないときは普通の距離（150〜290）を保つ": [
 "When not attacking, keeps a normal distance (150〜290). Waits with walls, healing, and counters",
-"不出招时保持普通距离。用墙、回复和反击来等待"
+"不出招时保持普通距离（150〜290）。用墙、回复和反击来等待"
 ],
 "技を撃たないときは遠い距離（290〜）を保つ": [
 "When not attacking, stays far (290〜). Waits in cover when idle",
-"不出招时保持远距离。空闲时在掩体后等待"
+"不出招时保持远距离（290〜）。空闲时在掩体后等待"
 ],
 "3すくみ：👊近→ 👣遠→ 🛹中→ 👊近": [
 "3-way: 👊Near → 👣Far → 🛹Mid → 👊Near.",
@@ -12925,15 +12933,15 @@
 ],
 "」になり、攻撃を受けにくく（防御1.07倍）なります": [
 "\" and take less damage (Defense ×1.07). If weaker, you get \"",
-"」，更不容易受伤。较弱时会变成「"
+"」，更不容易受伤（防御1.07倍）"
 ],
 "けいかい": [
 "On guard",
 "警戒"
 ],
 "」になり、受けやすく（0.93倍）なります": [
-"\" and take more damage (×0.93). Same group gives \"Rivals!\".",
-"」，更容易受伤。同一组之间会变成「是劲敌！」。"
+"\" and take more damage (×0.93)",
+"」，更容易受伤（0.93倍）"
 ],
 "左の番号をドラッグすると、順番を入れ替えられます": [
 "Drag the number on the left to change the order.",
@@ -13449,7 +13457,7 @@
 ],
 "当たるたびに必ずもう一度転がり、だんだん強くなる（5回まで）": [
 "Always rolls again on hit, getting stronger (up to 5). Stops on a miss",
-"每次命中必定再滚一次，越来越强。落空就停下"
+"每次命中必定再滚一次，越来越强（最多5次）。落空就停下"
 ],
 "足元に光を残し、3秒後にその上にいる味方のHPを50%回復": [
 "Leaves light underfoot; after 3s heals the ally on it by 50% HP",
@@ -13485,7 +13493,7 @@
 ],
 "しばらく動けなくなる（ふつうは0.7秒。ひっぱたきで壁にぶつかると3秒）": [
 "Can't move for a bit (usually 0.7s; 3s if slammed into a wall by Hippataki).",
-"暂时无法行动。"
+"暂时无法行动（通常0.7秒。被Hippataki撞到墙上时3秒）。"
 ],
 "しばらくの間、技を出そうとするとときどき転んだり、勝手によけたりする": [
 "For a while, sometimes trips or dodges on its own when trying to use a move.",
@@ -13497,7 +13505,7 @@
 ],
 "タイプの相性が良く、ダメージが2倍（2つのタイプどちらにもばつぐんなら4倍）": [
 "Good type matchup: damage ×2 (×4 if super effective on both types).",
-"属性相克有利，伤害2倍。"
+"属性相克有利，伤害2倍（对2种属性都拔群则4倍）。"
 ],
 "威力100以上の技。1戦で使える回数に限りがある": [
 "Moves with 100+ Power. Limited uses per battle.",
@@ -13529,7 +13537,7 @@
 ],
 "指示なしで自動でよける確率（平均約15%・最大60%）": [
 "Chance to dodge on its own (avg ~15%, max 60%).",
-"无需指令自动闪避的几率。"
+"无需指令自动闪避的几率（平均约15%，最高60%）。"
 ],
 "相手との距離。近い＝150未満・普通＝150〜290・遠い＝290以上": [
 "Distance to the foe. Near = under 150, Mid = 150–290, Far = 290+.",
@@ -13573,7 +13581,7 @@
 ],
 "相手が交代して出てきてから、この技をまだ撃っていないとき（10秒まで）": [
 "After the foe switches in, if this move hasn't been used yet (up to 10s). Fires before other conditions.",
-"对手替换上场后还没使出此招式时。优先于其他条件使出。"
+"对手替换上场后还没使出此招式时（10秒内）。优先于其他条件使出。"
 ],
 "いつもの動きのまま撃つ": [
 "Fires while moving as usual.",
@@ -13581,11 +13589,11 @@
 ],
 "距離150未満まで近づいてから撃つ（3秒たったら撃つ）": [
 "Fires after getting within 150 (fires anyway after 3s).",
-"靠近到距离不到150后使出。"
+"靠近到距离不到150后使出（3秒后也会使出）。"
 ],
 "260以上離れてから撃つ（3秒たったら撃つ）": [
 "Fires after getting 260+ away (fires anyway after 3s).",
-"拉开260以上后使出。"
+"拉开260以上后使出（3秒后也会使出）。"
 ],
 "障害物の陰に隠れてから撃つ": [
 "Fires after hiding behind an obstacle.",
@@ -13604,8 +13612,8 @@
 "人偶替换了"
 ],
 "他の端末で遊んだデータがあります（⟦0⟧）": [
-"There's data played on another device (⟦0⟧). Which do you want to use: that, or this device's? The one you don't pick will be erased.",
-"有在其他设备上玩过的数据。要使用它，还是本设备上的数据？没选的那份会被删除。"
+"There's save data from another device (⟦0⟧)",
+"有在其他设备上游玩的数据（⟦0⟧）"
 ],
 "他の端末で遊んだデータにそろえます": [
 "Switch to the data from the other device.",
@@ -13633,7 +13641,7 @@
 ],
 "復活コード（16文字）を入れてね": [
 "Enter your restore code (16 characters).",
-"请输入恢复代码。"
+"请输入恢复代码（16位）。"
 ],
 "そのコードのデータは見つかりませんでした": [
 "No data found for that code.",
@@ -13641,7 +13649,7 @@
 ],
 "コードは16文字です（Ｏ・Ｉ・０・１は使っていません）": [
 "Codes are 16 characters.",
-"代码为16位。"
+"代码为16位（不使用Ｏ、Ｉ、０、１）。"
 ],
 "データを初期化": [
 "Reset data",
@@ -13725,7 +13733,7 @@
 ],
 "：編成→強化で同じ種類のマギアを使うとポイントが増える（1体+1。1体50まで）": [
 ": In Team → Training points, use Magia of the same kind to gain points (+1 each, up to 50 per Magia). Spend them on any stat you like (redo with a Reset gear).",
-"：在编队 → 强化中使用同种魔机即可增加点数。分配到喜欢的能力上吧。"
+"：在编队 → 强化中使用同种魔机即可增加点数（每只+1，每只最多50）。分配到喜欢的能力上吧。"
 ],
 "：ふりわけギア・ランダムギア・はりかえギア・おなじいろギアなど": [
 ": Reset, Random, Swap, Same-Color gears, and more. Rarer upgrades: Choice, Special, and move-shape gears. They come from Mystery Boxes. Use them in Team → Items.",
@@ -14148,8 +14156,8 @@
 "背着雷鼓的雷兽。一敲鼓就会落雷。"
 ],
 "マギアは属性1つ＋種族1つ。属性の技は相手の属性と、種族の技は相手の種族とだけ比べる。◎＝有利（2倍）・△＝不利（0.5倍）。無と獣はどれともふつう": [
-"Each Magia has 1 Attribute + 1 Race. Attribute moves are compared only with the foe's Attribute, and Race moves only with the foe's Race. ◎ = Advantage, △ = Disadvantage. Normal and Beast are neutral against all.",
-"每只魔机有1个属性＋1个种族。属性招式只和对手的属性比较，种族招式只和对手的种族比较。◎＝有利、△＝不利。无和兽对谁都是普通效果。"
+"Each Magia has 1 Attribute + 1 Race. Attribute moves are compared only with the foe's Attribute, and Race moves only with the foe's Race. ◎ = Advantage (2×), △ = Disadvantage (0.5×). Normal and Beast are neutral against all.",
+"每只魔机有1个属性＋1个种族。属性招式只和对手的属性比较，种族招式只和对手的种族比较。◎＝有利（2倍）、△＝不利（0.5倍）。无和兽对谁都是普通效果。"
 ],
 "性格は能力の上下だけ。撃ち方が「その場で」の技はこの作戦の動きで撃ちます": [
 "Nature only changes stats. Moves set to fire \"on the spot\" follow this plan's movement.",
@@ -14168,8 +14176,8 @@
 "。用来决定平时的走位。"
 ],
 "」になり、受けやすく（0.93倍）なります。同じグループ同士だと「ライバルだ！」になります": [
-"\" and take more damage. Same group gives \"Rivals!\".",
-"」，更容易受伤。同一组之间会变成「是劲敌！」。"
+"\" and take more damage (×0.93). Same group gives \"Rivals!\".",
+"」，更容易受伤（0.93倍）。同一组之间会变成「是劲敌！」。"
 ],
 "です。上にある技ほど先に撃ちます": [
 ". Moves higher up are used first.",
@@ -14220,8 +14228,8 @@
 "钻入地下，从对手脚下攻击。出来时的攻击范围由体型决定。挖的洞会留下，不比自己大的魔机可以从洞钻到洞"
 ],
 "相手の場にまきびしをまく（3回まで重なる）。交代で出てきた相手にダメージ": [
-"Scatters spikes on the foe's side. Damages foes that switch in",
-"在对手场地撒下撒菱。对替换上场的对手造成伤害"
+"Scatters spikes on the foe's side (stacks up to 3). Damages foes that switch in",
+"在对手场地撒下撒菱（最多叠加3层）。对替换上场的对手造成伤害"
 ],
 "当てたら近くの壁の後ろへすばやく隠れる。壁がなければ元の場所へ戻る": [
 "On hit, quickly hides behind a nearby wall. If no wall, goes back to start",
@@ -14272,8 +14280,8 @@
 "上场后还没使出此招式时。优先于其他条件使出。"
 ],
 "相手が交代して出てきてから、この技をまだ撃っていないとき（10秒まで）。ほかの条件より先に撃つ": [
-"After the foe switches in, if this move hasn't been used yet. Fires before other conditions.",
-"对手替换上场后还没使出此招式时。优先于其他条件使出。"
+"After the foe switches in, if this move hasn't been used yet (up to 10s). Fires before other conditions.",
+"对手替换上场后还没使出此招式时（最多10秒）。优先于其他条件使出。"
 ],
 "⟦0⟧が変わる。+1で1.5倍・+2で2倍…最大+6（4倍）。下がると-1で2/3倍…最大-6（1/4倍）。交代すると元にもどる": [
 "⟦0⟧ changes. +1 = ×1.5, +2 = ×2 … up to +6. Lowered: -1 = ×2/3 … down to -6. Resets on switch.",
@@ -14320,12 +14328,12 @@
 "即可捕捉。性格、能力值和招式在捕捉时决定。"
 ],
 "はHP・こうげき・ぼうぎょ・属性攻撃・属性防御・素早さ・かいひの7つ。素早さが高いほど早く歩き、かいひが高いほど指示なしでよける。種族値・個体値（0〜31）・性格（↑1.1倍↓0.9倍）・強化で決まる": [
-" are 7: HP, Attack, Defense, Sp. Atk, Sp. Def, Speed, and Evasion. Higher Speed means faster walking; higher Evasion means more dodging without orders. They're set by base stats, IVs, Nature, and Training points.",
-"共有HP、攻击、防御、特攻、特防、速度、闪避7项。速度越高走得越快，闪避越高越会自动躲避。由种族值、个体值、性格和强化点数决定。"
+" are 7: HP, Attack, Defense, Sp. Atk, Sp. Def, Speed, and Evasion. Higher Speed means faster walking; higher Evasion means more dodging without orders. They're set by base stats, IVs (0–31), Nature (↑×1.1 ↓×0.9), and Training points.",
+"共有HP、攻击、防御、特攻、特防、速度、闪避7项。速度越高走得越快，闪避越高越会自动躲避。由种族值、个体值（0〜31）、性格（↑1.1倍 ↓0.9倍）和强化点数决定。"
 ],
 "：編成→強化で同じ種類のマギアを使うとポイントが増える（1体+1。1体50まで）。好きな能力にふりわけよう": [
-": In Team → Training points, use Magia of the same kind to gain points. Spend them on any stat you like.",
-"：在编队 → 强化中使用同种魔机即可增加点数。分配到喜欢的能力上吧。"
+": In Team → Training points, use Magia of the same kind to gain points (+1 each, up to 50 per Magia). Spend them on any stat you like.",
+"：在编队 → 强化中使用同种魔机即可增加点数（每只+1，每只最多50）。分配到喜欢的能力上吧。"
 ],
 "……やるじゃない。初めてにしては、いい戦いだったよ": [
 "……Not bad. That was a good battle for your first time.",
@@ -15107,18 +15115,6 @@
 "Get ⟦0⟧ random stickers of the chosen type (some may be unlearnable)",
 "随机获得⟦0⟧张所选属性的贴纸（也可能出现学不会的）"
 ],
-"トロフィー 大会で優勝したり、アリーナをクリアしたり、キングバトルで勝つともらえる。これまでの記録です。": [
-"Trophies: earned by winning tournaments, clearing the Arena, or winning King Battles. Your record so far.",
-"奖杯：在大会夺冠、通关竞技场或赢得王者之战即可获得。这是你至今的记录。"
-],
-"ボックス 空き地で弱らせたマギアに投げるとつかまえられる。バトルに勝ったり、ブラインドボックスから出る。": [
-"Capsules: throw one at a weakened Magia in the Vacant lot to catch it. Earned from battles and Blind Boxes.",
-"胶囊：在空地对虚弱的魔机投掷即可捕获。可通过战斗胜利或盲盒获得。"
-],
-"ジェム ブラインドボックスを待ち時間なしですぐ開けられる。バトルに勝ったり、大会で優勝するともらえる。": [
-"Gems: open Blind Boxes instantly with no wait. Earned by winning battles and tournaments.",
-"宝石：无需等待即可立即打开盲盒。赢得战斗或在大会夺冠即可获得。"
-],
 "レジェンド入り⟦0⟧かい！ヘッドたちは強くなって待っている。": [
 "Legend ×⟦0⟧! The Crew Heads have grown stronger and are waiting.",
 "已成为传奇⟦0⟧次！团长们变得更强，正在等你。"
@@ -15512,8 +15508,8 @@
 "共有HP、攻击、防御、特攻、特防、速度、闪避7项。速度越高走得越快，闪避（自动躲避的概率）所有魔机都是10%，不能分配强化点数。由种族值、个体值（0〜31）、性格（↑1.1倍 ↓0.9倍）和强化点数决定。"
 ],
 "はHP・攻撃・防御・属性攻撃・属性防御・素早さ・回避の7つ。素早さが高いほど早く歩く。回避（自動でよける確率）はどのマギアも10%で、強化ポイントはふれない。種族値・個体値（0〜31）・性格（↑1.1倍↓0.9倍）・強化で決まる": [
-" are 7: HP, Attack, Defense, Sp. Atk, Sp. Def, Speed, and Evasion. Higher Speed means faster walking; Evasion (the chance to auto-dodge) is 10% for every Magia and can't take Training points. They're set by base stats, IVs, Nature, and Training points.",
-"共有HP、攻击、防御、特攻、特防、速度、闪避7项。速度越高走得越快，闪避（自动躲避的概率）所有魔机都是10%，不能分配强化点数。由种族值、个体值、性格和强化点数决定。"
+" are 7: HP, Attack, Defense, Sp. Atk, Sp. Def, Speed, and Evasion. Higher Speed means faster walking; Evasion (the chance to auto-dodge) is 10% for every Magia and can't take Training points. They're set by base stats, IVs (0–31), Nature (↑×1.1 ↓×0.9), and Training points.",
+"共有HP、攻击、防御、特攻、特防、速度、闪避7项。速度越高走得越快，闪避（自动躲避的概率）所有魔机都是10%，不能分配强化点数。由种族值、个体值（0〜31）、性格（↑1.1倍 ↓0.9倍）和强化点数决定。"
 ],
 "5秒動けない。攻撃が当たると目をさます。": [
 "Can't move for 5s. Wakes up when hit by an attack.",
@@ -15582,5 +15578,477 @@
 "相打ち！判定は五分五分": [
 "Double KO! Decided by a coin flip",
 "同归于尽！以五五开判定胜负"
+],
+"⟦0⟧の勝負が途中で止まっています。": [
+"Your ⟦0⟧ match was interrupted.",
+"⟦0⟧的对战中途停止了。"
+],
+"バトルタワーの勝負が途中で止まっています。": [
+"Your Battle Tower match was interrupted.",
+"对战塔的对战中途停止了。"
+],
+"ドラフトバトルの勝負が途中で止まっています。": [
+"Your Draft Battle match was interrupted.",
+"选秀对战的对战中途停止了。"
+],
+"続きから始めます": [
+"It will resume where it stopped",
+"将从中断处继续"
+],
+"やめると負けになり、連勝はここで終わります。": [
+"If you quit, you lose and your win streak ends here.",
+"退出将判负，连胜到此结束。"
+],
+"やめると負けになり、このドラフトは終わります。": [
+"If you quit, you lose and this draft ends.",
+"退出将判负，本次选秀到此结束。"
+],
+"やめますか？": [
+"Quit?",
+"要退出吗？"
+],
+"外した技": [
+"(removed move)",
+"（已移除的招式）"
+],
+"外した技を撃った後": [
+"After using (removed move)",
+"使出（已移除的招式）后"
+],
+"外した技の効果が切れた": [
+"(removed move) wore off",
+"（已移除的招式）的效果结束"
+],
+"外した技を⟦0⟧回撃った": [
+"Used (removed move) ⟦0⟧×",
+"使出（已移除的招式）⟦0⟧次"
+],
+"「外した技」のままの条件があります。赤い条件をタップして、技を選びなおすか外してください": [
+"Some conditions still point to a removed move. Tap the red condition and pick another move, or remove it.",
+"有条件仍指向已移除的招式。请点击红色条件，重新选择招式或将其移除。"
+],
+"確定した設定に戻す": [
+"Back to confirmed setup",
+"恢复为已确定的设置"
+],
+"仮保存を消して、確定した設定に戻しますか？": [
+"Discard the draft and go back to the confirmed setup?",
+"要删除暂存，恢复为已确定的设置吗？"
+],
+"戻す": [
+"Go back",
+"恢复"
+],
+"次の相手": [
+"the next opponent",
+"下一个对手"
+],
+"自分が強い相手から受けるときは防御・属性防御が1.07倍、苦手な相手からは0.93倍。": [
+"When hit by a foe you beat, Defense and Sp. Def ×1.07; by a foe that beats you, ×0.93.",
+"受到被自己克制的对手攻击时，防御和特防为1.07倍；受到克制自己的对手攻击时为0.93倍。"
+],
+"自分が強い相手から受けるときは防御・属性防御が1.07倍、苦手な相手からは0.93倍": [
+"When hit by a foe you beat, Defense and Sp. Def ×1.07; by a foe that beats you, ×0.93",
+"受到被自己克制的对手攻击时，防御和特防为1.07倍；受到克制自己的对手攻击时为0.93倍"
+],
+"3すくみは作戦で決まります（性格は能力の上下だけ）。撃ち方が「その場で」の技はこの作戦の動きで撃ちます。": [
+"The 3-way matchup depends on your plan (nature only raises and lowers stats). Moves set to \"On the spot\" are used with this plan's movement.",
+"三方相克由作战决定（性格只影响能力的增减）。出招方式为「原地」的招式会按此作战的动作使出。"
+],
+"3すくみは作戦で決まります（性格は能力の上下だけ）。撃ち方が「その場で」の技はこの作戦の動きで撃ちます": [
+"The 3-way matchup depends on your plan (nature only raises and lowers stats). Moves set to \"On the spot\" are used with this plan's movement",
+"三方相克由作战决定（性格只影响能力的增减）。出招方式为「原地」的招式会按此作战的动作使出"
+],
+"訓練の条件が多すぎて相手に送れません。条件を減らしてね": [
+"Your training has too many conditions to send. Please remove some.",
+"训练条件太多，无法发送给对手。请减少条件。"
+],
+"通信が切れています": [
+"You are disconnected",
+"连接已断开"
+],
+"残り⟦0⟧秒（戻らないと負けになります）": [
+"⟦0⟧s left (you lose if you don't reconnect)",
+"剩余⟦0⟧秒（未恢复连接将判负）"
+],
+"通信が切れて戻れなかったので負けになりました": [
+"You lost because your connection dropped and did not come back",
+"因连接断开未能恢复，判为失败"
+],
+"パーティの上6体から3体を選んで戦います。": [
+"Pick 3 of your top 6 party Magia to battle.",
+"从队伍前6只中选3只出战。"
+],
+"パーティの上から3体で戦います。": [
+"Your top 3 party Magia will battle.",
+"由队伍前3只出战。"
+],
+"=0.5倍（不利）。相性は属性の技だけで決まり、種族の技はいつも等倍。技と同じタイプ（属性か種族）のマギアが使うと1.5倍。マスをタップ（カーソル）するとくわしく出る。": [
+"=×0.5 (Disadvantage). Matchups depend only on Attribute moves; Race moves are always neutral. A Magia using a move of its own type (Attribute or Race) gets ×1.5. Tap a cell (or move the cursor) for details.",
+"=0.5倍（不利）。相克只由属性招式决定，种族招式总是普通效果。魔机使用与自身同类型（属性或种族）的招式时为1.5倍。点击格子（或移动光标）可查看详情。"
+],
+"マギアは属性1つ＋種族1つ。相性は属性の技だけで決まる（種族の技はいつも等倍）。◎＝有利（2倍）・△＝不利（0.5倍）。種族は特性を持つ。": [
+"Each Magia has 1 Attribute + 1 Race. Matchups depend only on Attribute moves (Race moves are always neutral). ◎ = Advantage (2×), △ = Disadvantage (0.5×). Races have abilities.",
+"每只魔机有1个属性＋1个种族。相克只由属性招式决定（种族招式总是普通效果）。◎＝有利（2倍）、△＝不利（0.5倍）。种族带有特性。"
+],
+"マギアは属性1つ＋種族1つ。相性は属性の技だけで決まる（種族の技はいつも等倍）。◎＝有利（2倍）・△＝不利（0.5倍）。種族は特性を持つ": [
+"Each Magia has 1 Attribute + 1 Race. Matchups depend only on Attribute moves (Race moves are always neutral). ◎ = Advantage (2×), △ = Disadvantage (0.5×). Races have abilities",
+"每只魔机有1个属性＋1个种族。相克只由属性招式决定（种族招式总是普通效果）。◎＝有利（2倍）、△＝不利（0.5倍）。种族带有特性"
+],
+"たおれていないひかえの獣1体につき技の威力が10%上がる（3体の対戦では最大20%）": [
+"+10% move power per Beast still standing on the bench (up to 20% in 3-Magia battles)",
+"替补中每有1只未倒下的兽属性，招式威力+10%（3只对战时最多20%）"
+],
+"たおれていないひかえの獣1体につき技の威力が10%上がる（3体の対戦では最大20%）。": [
+"+10% move power per Beast still standing on the bench (up to 20% in 3-Magia battles).",
+"替补中每有1只未倒下的兽属性，招式威力+10%（3只对战时最多20%）。"
+],
+"守る技のCDが20%短い（攻撃を受けた瞬間に出したときはのぞく）": [
+"Defensive moves have 20% shorter CDs (except when fired the instant you are hit)",
+"防守类招式CD缩短20%（受到攻击瞬间使出时除外）"
+],
+"守る技のCDが20%短い（攻撃を受けた瞬間に出したときはのぞく）。": [
+"Defensive moves have 20% shorter CDs (except when fired the instant you are hit).",
+"防守类招式CD缩短20%（受到攻击瞬间使出时除外）。"
+],
+"大技（威力80以上か一撃技）": [
+"Big move (power 80+ or one-hit KO)",
+"大招（威力80以上或一击必杀）"
+],
+"大技（威力80以上）": [
+"Big move (power 80+)",
+"大招（威力80以上）"
+],
+"威力80以上の技か、一撃で倒す技。": [
+"Moves with 80+ Power, or moves that KO in one hit.",
+"威力80以上的招式，或一击打倒对手的招式。"
+],
+"威力80以上の技か、一撃で倒す技": [
+"Moves with 80+ Power, or moves that KO in one hit",
+"威力80以上的招式，或一击打倒对手的招式"
+],
+"相手の攻撃が当たるその瞬間。ガードシェル・はがねのしかえし・だしぬきなどに置くと、受けた瞬間にその場で出る（どれでも／大技＝威力80以上か一撃技だけ／相手のタイプ一致の技だけ／自分にばつぐんの技だけ）。ほかの条件と「かつ」で組み合わせられる。この条件を置かなければ、受けた瞬間には出ない。ガード系の技以外には置けない。": [
+"The instant a foe's attack hits. Set it on Guard Shell, Counter stance, Dashinuki, etc. to fire right when hit (Any / Big moves only = power 80+ or one-hit KO / Foe's same-type moves only / Moves super effective on me only). Can combine with other conditions using \"AND\". Without this condition, it won't fire when hit. Only for guard-type moves.",
+"对手的攻击命中的那一瞬间。放在Guard Shell、反击架势、Dashinuki等招式上，受击瞬间就会当场使出（任意／仅大招＝威力80以上或一击必杀／仅对手的同属性招式／仅对自己效果拔群的招式）。可用「且」与其他条件组合。不放此条件则受击瞬间不会使出。只能放在防守类招式上。"
+],
+"相手の攻撃が当たるその瞬間。ガードシェル・はがねのしかえし・だしぬきなどに置くと、受けた瞬間にその場で出る（どれでも／大技＝威力80以上か一撃技だけ／相手のタイプ一致の技だけ／自分にばつぐんの技だけ）。ほかの条件と「かつ」で組み合わせられる。この条件を置かなければ、受けた瞬間には出ない。ガード系の技以外には置けない": [
+"The instant a foe's attack hits. Set it on Guard Shell, Counter stance, Dashinuki, etc. to fire right when hit (Any / Big moves only = power 80+ or one-hit KO / Foe's same-type moves only / Moves super effective on me only). Can combine with other conditions using \"AND\". Without this condition, it won't fire when hit. Only for guard-type moves",
+"对手的攻击命中的那一瞬间。放在Guard Shell、反击架势、Dashinuki等招式上，受击瞬间就会当场使出（任意／仅大招＝威力80以上或一击必杀／仅对手的同属性招式／仅对自己效果拔群的招式）。可用「且」与其他条件组合。不放此条件则受击瞬间不会使出。只能放在防守类招式上"
+],
+"自分が選んだ状態異常（やけど・まひ・どく・凍結）か混乱になっているとき。あらいながすでなおすときに使う。「どく」はもうどくもふくむ。": [
+"When you have the chosen status (Burn, Paralysis, Poison, Freeze) or Confusion. Use it to cure with Arainagasu. \"Poison\" includes Bad poison.",
+"自己处于所选的异常状态（灼伤、麻痹、中毒、冰冻）或混乱时。用Arainagasu治愈时使用。「中毒」也包括剧毒。"
+],
+"自分が選んだ状態異常（やけど・まひ・どく・凍結）か混乱になっているとき。あらいながすでなおすときに使う。「どく」はもうどくもふくむ": [
+"When you have the chosen status (Burn, Paralysis, Poison, Freeze) or Confusion. Use it to cure with Arainagasu. \"Poison\" includes Bad poison",
+"自己处于所选的异常状态（灼伤、麻痹、中毒、冰冻）或混乱时。用Arainagasu治愈时使用。「中毒」也包括剧毒"
+],
+"場のフィールドが選んだもののとき（でんかい・そうげん・ねんりきのば・なし）。フィールドは15秒続く。": [
+"When the field is the chosen one (Electric, Grassy, Psychic, None). Fields last 15s.",
+"场上的场地为所选种类时（电气、青草、精神、无）。场地持续15秒。"
+],
+"場のフィールドが選んだもののとき（でんかい・そうげん・ねんりきのば・なし）。フィールドは15秒続く": [
+"When the field is the chosen one (Electric, Grassy, Psychic, None). Fields last 15s",
+"场上的场地为所选种类时（电气、青草、精神、无）。场地持续15秒"
+],
+"12秒続く。3秒ごとに最大HPの1/32のダメージ。物理技のダメージが半分になる。回復量が半分になる。火属性はならない。": [
+"Lasts 12s. Damage of 1/32 max HP every 3s. Physical move damage is halved. Healing received is halved. Fire types are immune.",
+"持续12秒。每3秒受到最大HP 1/32的伤害。物理招式的伤害减半。受到的回复量减半。火属性不会灼伤。"
+],
+"12秒続く。3秒ごとに最大HPの1/32のダメージ。物理技のダメージが半分になる。回復量が半分になる。火属性はならない": [
+"Lasts 12s. Damage of 1/32 max HP every 3s. Physical move damage is halved. Healing received is halved. Fire types are immune",
+"持续12秒。每3秒受到最大HP 1/32的伤害。物理招式的伤害减半。受到的回复量减半。火属性不会灼伤"
+],
+"10秒続く。素早さが半分。2.5秒ごとに25%で0.8秒しびれて動けない。雷属性はならない。": [
+"Lasts 10s. Speed halved. Every 2.5s, 25% chance to be stuck for 0.8s. Electric types are immune.",
+"持续10秒。速度减半。每2.5秒有25%几率麻痹0.8秒无法行动。雷属性不会麻痹。"
+],
+"10秒続く。素早さが半分。2.5秒ごとに25%で0.8秒しびれて動けない。雷属性はならない": [
+"Lasts 10s. Speed halved. Every 2.5s, 25% chance to be stuck for 0.8s. Electric types are immune",
+"持续10秒。速度减半。每2.5秒有25%几率麻痹0.8秒无法行动。雷属性不会麻痹"
+],
+"15秒続く。3秒ごとにダメージ。最大HPの1/48から始まり、そのたびに増えて1/12まで。交代すると増え方がもどる。回復量が半分になる。機械の種族はならない。": [
+"Lasts 15s. Damage every 3s. Starts at 1/48 max HP and grows each time, up to 1/12. Resets on switch. Healing received is halved. Machine race is immune.",
+"持续15秒。每3秒受到伤害。从最大HP的1/48开始，每次增加，最多1/12。替换后增幅重置。受到的回复量减半。机械种族不会中毒。"
+],
+"15秒続く。3秒ごとにダメージ。最大HPの1/48から始まり、そのたびに増えて1/12まで。交代すると増え方がもどる。回復量が半分になる。機械の種族はならない": [
+"Lasts 15s. Damage every 3s. Starts at 1/48 max HP and grows each time, up to 1/12. Resets on switch. Healing received is halved. Machine race is immune",
+"持续15秒。每3秒受到伤害。从最大HP的1/48开始，每次增加，最多1/12。替换后增幅重置。受到的回复量减半。机械种族不会中毒"
+],
+"12秒続く。3秒ごとに最大HPの1/24のダメージ。回復量が半分になる。機械の種族はならない。": [
+"Lasts 12s. Damage of 1/24 max HP every 3s. Healing received is halved. Machine race is immune.",
+"持续12秒。每3秒受到最大HP 1/24的伤害。受到的回复量减半。机械种族不会中毒。"
+],
+"12秒続く。3秒ごとに最大HPの1/24のダメージ。回復量が半分になる。機械の種族はならない": [
+"Lasts 12s. Damage of 1/24 max HP every 3s. Healing received is halved. Machine race is immune",
+"持续12秒。每3秒受到最大HP 1/24的伤害。受到的回复量减半。机械种族不会中毒"
+],
+"ダメージが1.5倍。当たる確率は1/24。「急所に当たりやすい」技は1/8。": [
+"Damage ×1.5. The chance is 1/24, or 1/8 for moves with a high critical hit ratio.",
+"伤害1.5倍。几率为1/24，「容易击中要害」的招式为1/8。"
+],
+"ダメージが1.5倍。当たる確率は1/24。「急所に当たりやすい」技は1/8": [
+"Damage ×1.5. The chance is 1/24, or 1/8 for moves with a high critical hit ratio",
+"伤害1.5倍。几率为1/24，「容易击中要害」的招式为1/8"
+],
+"タイプの相性が良く、ダメージが2倍。": [
+"Good type matchup: damage ×2.",
+"属性相克有利，伤害2倍。"
+],
+"タイプの相性が良く、ダメージが2倍": [
+"Good type matchup: damage ×2",
+"属性相克有利，伤害2倍"
+],
+"2.5秒後に相手を眠らせる": [
+"Makes the foe fall asleep after 2.5s",
+"2.5秒后让对手睡着"
+],
+"2.5秒後に相手を眠らせる。": [
+"Makes the foe fall asleep after 2.5s.",
+"2.5秒后让对手睡着。"
+],
+"当たると2.5秒後に眠る": [
+"Target falls asleep 2.5s after being hit",
+"命中2.5秒后会睡着"
+],
+"当たると2.5秒後に眠る。": [
+"Target falls asleep 2.5s after being hit.",
+"命中2.5秒后会睡着。"
+],
+"9秒間、味方の素早さが1.5倍になる": [
+"Allies' Speed ×1.5 for 9s",
+"9秒内我方速度变为1.5倍"
+],
+"9秒間、味方の素早さが1.5倍になる。": [
+"Allies' Speed ×1.5 for 9s.",
+"9秒内我方速度变为1.5倍。"
+],
+"よけられない": [
+"Can't be dodged",
+"无法躲开"
+],
+"よけられない。": [
+"Can't be dodged.",
+"无法躲开。"
+],
+"よけられない切りつけ": [
+"A slash that can't be dodged",
+"无法躲开的斩击"
+],
+"よけられない切りつけ。": [
+"A slash that can't be dodged.",
+"无法躲开的斩击。"
+],
+"相手へ曲がって突っこみ、よけられない": [
+"Curves toward the foe and can't be dodged",
+"朝对手转弯冲去，无法躲开"
+],
+"相手へ曲がって突っこみ、よけられない。": [
+"Curves toward the foe and can't be dodged.",
+"朝对手转弯冲去，无法躲开。"
+],
+"よけられない。影になって相手の後ろへ駆け抜け、しるしを刻む。⟦0⟧秒後、その間に与えたダメージの⟦1⟧%を追加で与える": [
+"Can't be dodged. Dashes behind the foe as a shadow and leaves a mark. After ⟦0⟧s, deals an extra ⟦1⟧% of the damage dealt meanwhile",
+"无法躲开。化为影子冲到对手背后，刻下印记。⟦0⟧秒后，追加期间所造成伤害的⟦1⟧%"
+],
+"よけられない。影になって相手の後ろへ駆け抜け、しるしを刻む。6秒後、その間に与えたダメージの40%を追加で与える": [
+"Can't be dodged. Turns into a shadow, dashes behind the foe, and leaves a mark. After 6 sec, deals an extra 40% of the damage dealt meanwhile",
+"无法躲开。化为影子冲到对手身后，刻下印记。6秒后追加这段时间造成伤害的40%"
+],
+"よけられない。影になって相手の後ろへ駆け抜け、しるしを刻む。6秒後、その間に与えたダメージの40%を追加で与える。": [
+"Can't be dodged. Turns into a shadow, dashes behind the foe, and leaves a mark. After 6 sec, deals an extra 40% of the damage dealt meanwhile.",
+"无法躲开。化为影子冲到对手身后，刻下印记。6秒后追加这段时间造成伤害的40%。"
+],
+"体が透けて、獣型・人型の技がすり抜ける（交代すると切れる）": [
+"Body turns see-through: Beast-type and Human-type moves pass through (ends on switch)",
+"身体变透明，兽型、人型的招式会穿过（替换后失效）"
+],
+"体が透けて、獣型・人型の技がすり抜ける（交代すると切れる）。": [
+"Body turns see-through: Beast-type and Human-type moves pass through (ends on switch).",
+"身体变透明，兽型、人型的招式会穿过（替换后失效）。"
+],
+"体が透けて、獣型・人型の技がすり抜ける": [
+"Body turns see-through: Beast-type and Human-type moves pass through",
+"身体变透明，兽型、人型的招式会穿过"
+],
+"体が透けて、獣型・人型の技がすり抜ける。": [
+"Body turns see-through: Beast-type and Human-type moves pass through.",
+"身体变透明，兽型、人型的招式会穿过。"
+],
+"使ってから2.5秒の間に倒されたら、相手も一緒に倒れる": [
+"If you're KO'd within 2.5s of using this, the foe goes down too",
+"使用后2.5秒内如果被打倒，对手也会一起倒下"
+],
+"使ってから2.5秒の間に倒されたら、相手も一緒に倒れる。": [
+"If you're KO'd within 2.5s of using this, the foe goes down too.",
+"使用后2.5秒内如果被打倒，对手也会一起倒下。"
+],
+"当たると種がつき、3秒ごとに最大HPの1/16を吸い取る": [
+"Plants a seed that drains 1/16 of max HP every 3s",
+"命中后种下种子，每3秒吸取最大HP的1/16"
+],
+"当たると種がつき、3秒ごとに最大HPの1/16を吸い取る。": [
+"Plants a seed that drains 1/16 of max HP every 3s.",
+"命中后种下种子，每3秒吸取最大HP的1/16。"
+],
+"小さな電気の弾をとばす。10%でまひにする": [
+"Shoots a small electric ball. 10%: Paralysis",
+"发射小电球。10%造成麻痹"
+],
+"小さな電気の弾をとばす。10%でまひにする。": [
+"Shoots a small electric ball. 10%: Paralysis.",
+"发射小电球。10%造成麻痹。"
+],
+"電気をおびたキバでかみつく。10%でまひにする": [
+"Bites with electric fangs. 10%: Paralysis",
+"用带电的牙咬住对手。10%造成麻痹"
+],
+"電気をおびたキバでかみつく。10%でまひにする。": [
+"Bites with electric fangs. 10%: Paralysis.",
+"用带电的牙咬住对手。10%造成麻痹。"
+],
+"炎をまとったこぶしでなぐる。10%でやけどにする": [
+"Punches with a flaming fist. 10%: Burn",
+"用缠着火焰的拳头殴打。10%造成灼伤"
+],
+"炎をまとったこぶしでなぐる。10%でやけどにする。": [
+"Punches with a flaming fist. 10%: Burn.",
+"用缠着火焰的拳头殴打。10%造成灼伤。"
+],
+"相手の場に岩を浮かべる。交代で出てきた相手にダメージ（HPは1残る）": [
+"Floats rocks on the foe's side. Damages foes that switch in (always leaves 1 HP)",
+"在对手场地浮起岩石。对替换上场的对手造成伤害（至少保留1HP）"
+],
+"相手の場に岩を浮かべる。交代で出てきた相手にダメージ（HPは1残る）。": [
+"Floats rocks on the foe's side. Damages foes that switch in (always leaves 1 HP).",
+"在对手场地浮起岩石。对替换上场的对手造成伤害（至少保留1HP）。"
+],
+"相手の場にまきびしをまく（3回まで重なる）。交代で出てきた相手にダメージ（HPは1残る）。飛んでいる相手には効かない": [
+"Scatters spikes on the foe's side (stacks up to 3). Damages foes that switch in (always leaves 1 HP). Doesn't affect flying foes",
+"在对手场地撒下撒菱（最多叠加3层）。对替换上场的对手造成伤害（至少保留1HP）。对飞行中的对手无效"
+],
+"相手の場にまきびしをまく（3回まで重なる）。交代で出てきた相手にダメージ（HPは1残る）。飛んでいる相手には効かない。": [
+"Scatters spikes on the foe's side (stacks up to 3). Damages foes that switch in (always leaves 1 HP). Doesn't affect flying foes.",
+"在对手场地撒下撒菱（最多叠加3层）。对替换上场的对手造成伤害（至少保留1HP）。对飞行中的对手无效。"
+],
+"作戦の3すくみ": [
+"Plan triangle",
+"作战三角克制"
+],
+"：👊がんがん（近）は👣ちくちく（遠）に強く、👣ちくちくは🛹どっしり（中）に、🛹どっしりは👊がんがんに強い。受ける側の防御・属性防御が、自分が強い相手からなら1.07倍、苦手な相手からなら0.93倍になる。作戦は訓練で選べる。": [
+": 👊Rush (near) beats 👣Poke (far), 👣Poke beats 🛹Steady (mid), and 🛹Steady beats 👊Rush. When you are hit, your Defense and Sp. Def become ×1.07 against a foe you beat and ×0.93 against a foe that beats you. Choose your plan in Training.",
+"：👊猛攻（近）克制👣游击（远），👣游击克制🛹稳守（中），🛹稳守克制👊猛攻。受击方的防御和特防，面对被自己克制的对手时为1.07倍，面对克制自己的对手时为0.93倍。作战可在训练中选择。"
+],
+"：技を使うと、その技だけがCDになり、終わるまで撃てない（ほかの技は撃てる）。強い技ほど長く待つので、技の組み合わせがかんじん。": [
+": When you use a move, only that move goes on CD and can't be used until it ends (other moves still can). Stronger moves wait longer, so your mix of moves matters.",
+"：使用招式后，只有该招式进入CD，结束前无法使用（其他招式仍可使用）。越强的招式等待越久，所以招式的搭配很关键。"
+],
+"時間": [
+"Time",
+"时间"
+],
+"：1試合は4分まで。3分をすぎるとサドンデスになり、場にいるマギアのHPが3秒ごとにけずれる（だんだん強くなる）。4分たったら、チーム全員の残りHPの割合が多いほうの勝ち。": [
+": A match lasts up to 4 minutes. After 3 minutes, Sudden Death begins and Magia on the field lose HP every 3s (more and more). At 4 minutes, the team with the higher total share of HP left wins.",
+"：每场最长4分钟。超过3分钟进入骤死战，场上的魔机每3秒损失HP（越来越多）。满4分钟时，全队剩余HP比例较高的一方获胜。"
+],
+"：編成→強化で同じ種類のマギアを使うとポイントが増える（1体+1。1体50まで）。バトルに出て勝っても+1。好きな能力にふりわけよう（ふりなおしはふりわけギア）。": [
+": In Team → Training points, use Magia of the same kind to gain points (+1 each, up to 50 per Magia). Winning a battle it took part in also gives +1. Spend them on any stat you like (redo with a Reset gear).",
+"：在编队 → 强化中使用同种魔机即可增加点数（每只+1，每只最多50）。出场并获胜也会+1。分配到喜欢的能力上吧（用分配齿轮可重新分配）。"
+],
+"：ふりわけギア・ランダムギア・はりかえギア・おなじいろギアなど。上位版のえらべるギア・とくべつギア・技の形のギア（とっしん・とびどうぐなど）は出にくい。ブラインドボックスやショップ、ヘッド・キングバトル・タワーのごほうびで手に入る。編成→ アイテムで使う。": [
+": Reset, Random, Swap, Same-Color gears, and more. Rarer upgrades: Choice, Special, and move-shape gears (Dash, Projectile, etc.). Get them from Blind Boxes, the Shop, and rewards from Crew Heads, King Battles and the Tower. Use them in Team → Items.",
+"：分配齿轮、随机齿轮、替换齿轮、同色齿轮等。高级版的可选齿轮、特别齿轮、招式形状齿轮（突进、飞行道具等）较难获得。可从盲盒、商店，以及团长、王者之战、对战塔的奖励中获得。在编队 → 道具中使用。"
+],
+"で好きな技を覚えさせよう（訓練で★のない技を置いて確定）。": [
+" let you teach any move you like (in Training, place a move without ★ and confirm).",
+"可以让魔机学会喜欢的招式（在训练中放上没有★的招式并确定）。"
+],
+"ヘッドたちが強くなって待っている…": [
+"The Crew Heads are waiting, stronger than before…",
+"团长们变强了，正在等着你…"
+],
+"サドンデス！だんだんHPがけずれていく！": [
+"Sudden death! HP will slowly drain!",
+"骤死战！HP会慢慢减少！"
+],
+"チームに入ると、勝つたびにチームにポイントが入る（オンライン対戦+3、そのほか+1。空き地はのぞく）。今週のポイントでチームランキングを競おう！（残り⟦0⟧日・1チーム ⟦1⟧にんまで）": [
+"Join a team and every win earns it points (online battle +3, others +1, vacant lot excluded). Compete in the Team Ranking with this week's points! (⟦0⟧ days left, up to ⟦1⟧ per team)",
+"加入队伍后，每次胜利都会为队伍赢得点数（在线对战 +3，其他 +1，空地除外）。用本周的点数争夺队伍排行榜吧！（剩余⟦0⟧天、每个队伍最多⟦1⟧人）"
+],
+"キングバトルで優勝したり、バトルタワーで21連勝したり、ドラフトバトルを最後までクリアするともらえる。これまでの記録です。": [
+"Earned by winning King Battles, getting 21 straight wins in the Battle Tower, or clearing a whole Draft Battle. This is your record so far.",
+"在王者之战夺冠、在对战塔取得21连胜，或通关整个选秀对战即可获得。这是你至今的记录。"
+],
+"キングバトルで優勝したり、バトルタワーで21連勝したり、ドラフトバトルを最後までクリアするともらえる。これまでの記録です": [
+"Earned by winning King Battles, getting 21 straight wins in the Battle Tower, or clearing a whole Draft Battle. This is your record so far",
+"在王者之战夺冠、在对战塔取得21连胜，或通关整个选秀对战即可获得。这是你至今的记录"
+],
+"ブラインドボックスを待ち時間なしですぐ開けられる。バトルに勝ったり、キングバトルで優勝するともらえる。": [
+"Open Blind Boxes instantly with no wait. Earned by winning battles and King Battles.",
+"无需等待即可立即打开盲盒。赢得战斗或在王者之战夺冠即可获得。"
+],
+"ブラインドボックスを待ち時間なしですぐ開けられる。バトルに勝ったり、キングバトルで優勝するともらえる": [
+"Open Blind Boxes instantly with no wait. Earned by winning battles and King Battles",
+"无需等待即可立即打开盲盒。赢得战斗或在王者之战夺冠即可获得"
+],
+"空き地で弱らせたマギアに投げるとつかまえられる。バトルに勝ったり、ブラインドボックスから出る。": [
+"Throw one at a weakened Magia in the Vacant lot to catch it. Earned from battles and Blind Boxes.",
+"在空地对虚弱的魔机投掷即可捕获。可通过战斗胜利或盲盒获得。"
+],
+"空き地で弱らせたマギアに投げるとつかまえられる。バトルに勝ったり、ブラインドボックスから出る": [
+"Throw one at a weakened Magia in the Vacant lot to catch it. Earned from battles and Blind Boxes",
+"在空地对虚弱的魔机投掷即可捕获。可通过战斗胜利或盲盒获得"
+],
+"バトルタワー ⟦0⟧戦目": [
+"Battle Tower, battle ⟦0⟧",
+"对战塔 第⟦0⟧战"
+],
+"⟦0⟧（先頭）＋仲間⟦1⟧体で次の相手の⟦2⟧体と⟦3⟧回（今の設定。保存前でもOK）。記録はこの子の分": [
+"⟦0⟧ (lead) + ⟦1⟧ allies vs. the next opponent's ⟦2⟧ Magia, ⟦3⟧ times (current settings; works before saving). Results are for this Magia.",
+"⟦0⟧（首发）＋⟦1⟧只伙伴对战下一个对手的⟦2⟧只魔机，共⟦3⟧次（当前设定，保存前也可）。记录为此魔机的数据。"
+],
+"⟦0⟧（先頭）＋仲間⟦1⟧体で⟦2⟧の⟦3⟧体と⟦4⟧回（今の設定。保存前でもOK）。記録はこの子の分": [
+"⟦0⟧ (lead) + ⟦1⟧ allies vs. ⟦2⟧ (⟦3⟧ Magia), ⟦4⟧ times (current settings; works before saving). Results are for this Magia.",
+"⟦0⟧（首发）＋⟦1⟧只伙伴对战⟦2⟧的⟦3⟧只魔机，共⟦4⟧次（当前设定，保存前也可）。记录为此魔机的数据。"
+],
+"相手の場にいばらをまく（3回まで重なる）。交代で出てきた相手にダメージ（HPは1残る）。飛んでいる相手には効かない": [
+"Scatters thorns on the foe's side (stacks up to 3). Damages foes that switch in (always leaves 1 HP). No effect on flying foes",
+"在对手场地撒下荆棘（最多叠加3次）。对替换上场的对手造成伤害（至少保留1HP）。对飞行中的对手无效"
+],
+"相手の場にいばらをまく（3回まで重なる）。交代で出てきた相手にダメージ（HPは1残る）。飛んでいる相手には効かない。": [
+"Scatters thorns on the foe's side (stacks up to 3). Damages foes that switch in (always leaves 1 HP). No effect on flying foes.",
+"在对手场地撒下荆棘（最多叠加3次）。对替换上场的对手造成伤害（至少保留1HP）。对飞行中的对手无效。"
+],
+"一番効いた技": [
+"Best move",
+"最有效的招式"
+],
+"一番ダメージを受けた技": [
+"Hurt most by",
+"受伤最多的招式"
+],
+"倒れた順": [
+"Knockout order",
+"倒下顺序"
+],
+"ダメージ": [
+"damage",
+"伤害"
+],
+"サドンデス": [
+"Sudden death",
+"骤死战"
+],
+"反動": [
+"Recoil",
+"反作用力"
+],
+"ざんきょう": [
+"Echo",
+"残响"
+],
+"はね返し": [
+"Counter",
+"反弹"
 ]
 }
