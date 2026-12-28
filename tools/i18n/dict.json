@@ -16018,5 +16018,37 @@
 "相手の場にいばらをまく（3回まで重なる）。交代で出てきた相手にダメージ（HPは1残る）。飛んでいる相手には効かない。": [
 "Scatters thorns on the foe's side (stacks up to 3). Damages foes that switch in (always leaves 1 HP). No effect on flying foes.",
 "在对手场地撒下荆棘（最多叠加3次）。对替换上场的对手造成伤害（至少保留1HP）。对飞行中的对手无效。"
+],
+"一番効いた技": [
+"Best move",
+"最有效的招式"
+],
+"一番ダメージを受けた技": [
+"Hurt most by",
+"受伤最多的招式"
+],
+"倒れた順": [
+"Knockout order",
+"倒下顺序"
+],
+"ダメージ": [
+"damage",
+"伤害"
+],
+"サドンデス": [
+"Sudden death",
+"骤死战"
+],
+"反動": [
+"Recoil",
+"反作用力"
+],
+"ざんきょう": [
+"Echo",
+"残响"
+],
+"はね返し": [
+"Counter",
+"反弹"
 ]
 }
