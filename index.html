@@ -9888,7 +9888,7 @@ function fxWorldSet(o) { o = o || {};
 const VBITS = ['protect', 'sub', 'counter', 'dbond', 'confuse', 'seed', 'curse', 'yawn', 'taunt', 'encore', 'healBlock', 'web', 'charged', 'gshift'];
 function netSnapshot() {
   const F = (f) => { if (!f) return null; const c = f.cur; let vb = 0; VBITS.forEach((k, i) => { if (f.v[k]) vb |= 1 << i; });
-    return [f.side, B.sides[f.side].fs.indexOf(f), r1(f.x), r1(f.y), f.face, f.state, r1(f.hp), r1(f.stT), r1(f.scale == null ? 1 : f.scale), f.status || '', vb, c ? [c.id, r1(c.t), r1(c.wind), r1(c.ang), r1(c.tx), r1(c.ty), c.pts ? c.pts.map(p => [r1(p.x), r1(p.y), r1(p.r || 0), r1(p.ring || 0)]) : 0, c.len != null ? r1(c.len) : null] : 0, r1(f.inv), r1(f.flash), r1(B.t - (f.fireT || -9)), STAGE_KEYS.map(k => f.st[k]), r1(f.lagMax || 0), r1(f.swapLag || 0), r1(f.hurtInv || 0), fxExtra(f), (f.moves || []).map(id => [(f.uses && f.uses[id]) || 0, r1((f.cd && f.cd[id]) || 0)]), bodyAct(f)]; };   /* 20：技の のこり回数・まち時間（ゲストの ボタン）、21：からだの うごき（むき・かたむき） */
+    return [f.side, B.sides[f.side].fs.indexOf(f), r1(f.x), r1(f.y), f.face, f.state, r1(f.hp), r1(f.stT), r1(f.scale == null ? 1 : f.scale), f.status || '', vb, c ? [c.id, r1(c.t), r1(c.wind), r1(c.ang), r1(c.tx), r1(c.ty), c.pts ? c.pts.map(p => [r1(p.x), r1(p.y), r1(p.r || 0), r1(p.ring || 0)]) : 0, c.len != null ? r1(c.len) : null] : 0, r1(f.inv), r1(f.flash), r1(B.t - (f.fireT || -9)), STAGE_KEYS.map(k => f.st[k]), r1(f.lagMax || 0), r1(f.swapLag || 0), r1(f.hurtInv || 0), fxExtra(f), (f.moves || []).map(id => [(f.uses && f.uses[id]) || 0, r1((f.cd && f.cd[id]) || 0)]), bodyAct(f)]; };   /* 20：技の のこり回数・まち時間（ゲストの ボタン）、21：からだの うごき（むき・「！」） */
   const sides = B.sides.map(sd => ({ a: sd.act, hp: sd.fs.map(x => r1(x.hp)), mh: sd.fs.map(x => x.maxHp), fa: sd.fs.map(x => x.fainted ? 1 : 0), st: sd.fs.map(x => x.status || ''), cd: r1(sd.swapCd), dc: r1(sd.dodgeCmd || 0), hz: sd.hz, tl: r1(sd.tail), tr: sd.trainer ? [r1(sd.trainer.shout), sd.trainer.pose || ''] : 0 }));
   const snap = { n: ++NET.snapN, ...(B.stampSeq ? { sm: B.stampSeq } : {}), t: Math.round(B.t * 1000) / 1000,   /* 時刻は こまかく（ゲストが あいだを なめらかに つなぐ） */ mt: r1(B.modeT), m: B.mode, sh: r1(B.shake), fl: r1(B.scrFlash || 0), ch: r1(B.cheer), tr: r1(B.trickRoom),
     f: [F(active(0)), F(active(1))], s: sides, p: B.projs.map(p => [r1(p.x), r1(p.y), r1(p.vx), r1(p.vy), MOVE_ID.get(p.m), r1(p.rot), p.side, p.pat || '', p.el || 0]),
@@ -11729,13 +11729,12 @@ function updHUD() { updEnv();
    描画
    ===================================================================== */
 const dotR = (v) => Math.round(v / PIX_D) * PIX_D;   // ドットの 格子に そろえる（カメラ・エフェクトと おなじ あらさ）
-function drawSprite(img, x, y, face, scale, alpha, sx, sy, skew) {
+function drawSprite(img, x, y, face, scale, alpha, sx, sy) {
   const w = img.width * scale * (sx || 1), h = img.height * scale * (sy || 1);
   if (w < 1 || h < 1) return;
   ctx.save();
   if (alpha != null) ctx.globalAlpha = alpha;
   ctx.translate(dotR(x), dotR(y));
-  if (skew) ctx.transform(1, 0, -skew, 1, 0, 0);   // かたむき：あしもとは そのまま、あたまほど すすむ ほうへ
   ctx.scale(face < 0 ? -1 : 1, 1);
   ctx.drawImage(img, Math.round(-w / 2), Math.round(-h), Math.round(w), Math.round(h));
   ctx.restore();
@@ -12737,23 +12736,21 @@ function bodyAct(f) {
   if (f.queued || (f.order && f.order.k === 'flank')) return 2;
   return f.awayT > 0 || f.trGo === 'far' || (f.order && f.order.k === 'hide') ? 3 : 0;
 }
-// むき・かたむき・はずみ：にげる／はなれる ときは すすむ ほうを むいて はしる。ちかづく ときは まえに かたむく。ようすを みる ときは あいてを みた まま
+// むき：にげる／はなれる ときは すすむ ほうを むいて はしる。ちかづく・ようすを みる ときは あいてを みた まま
 function bodyVis(f) {
-  const z = f.vz || (f.vz = { t: B.t, x: f.x, y: f.y, vx: 0, vy: 0, k: 0, hop: 0, face: f.face, ft: 0, act: 0, ex: -9 });
+  const z = f.vz || (f.vz = { t: B.t, x: f.x, y: f.y, vx: 0, face: f.face, ft: 0, wt: 0, act: 0, ex: -9 });
   const dt = B.t - z.t; if (dt <= 0 && dt > -.5) return z;
-  if (dt > .3 || dt < 0 || DM.hypot(f.x - z.x, f.y - z.y) > 120) { Object.assign(z, { t: B.t, x: f.x, y: f.y, vx: 0, vy: 0, k: 0, hop: 0, face: f.face, ft: 0, act: 0 }); return z; }
-  const m = Math.min(1, dt * 14); z.vx += ((f.x - z.x) / dt - z.vx) * m; z.vy += ((f.y - z.y) / dt - z.vy) * m; z.x = f.x; z.y = f.y; z.t = B.t;
-  const a = bodyAct(f), free = f.state === 'free', v = DM.hypot(z.vx, z.vy), toward = z.vx * f.face;
+  if (dt > .3 || dt < 0 || DM.hypot(f.x - z.x, f.y - z.y) > 120) { Object.assign(z, { t: B.t, x: f.x, y: f.y, vx: 0, face: f.face, ft: 0, wt: 0, act: 0 }); return z; }
+  z.vx += ((f.x - z.x) / dt - z.vx) * Math.min(1, dt * 14); z.x = f.x; z.y = f.y; z.t = B.t;
+  const a = bodyAct(f), free = f.state === 'free';
   if (a === 1 && z.act !== 1 && B.t - z.ex > 1.5) z.ex = B.t;   // きづいた：「！」
   z.act = a; z.ft = Math.max(0, z.ft - dt);
   // むき：すこし つづいたら かえて、いちど かえたら すこしの あいだ そのまま（ちらちら しない）。技を 出す ときは すぐ あいてを むく
   const run13 = a === 1 || a === 3, want = run13 ? (Math.abs(z.vx) > 30 ? (z.vx > 0 ? 1 : -1) : z.face) : f.face;
   if (!free) { z.face = f.face; z.ft = z.wt = 0; }
   else if (want === z.face) z.wt = 0;
-  else if ((z.wt = (z.wt || 0) + dt) > (run13 ? .06 : .2) && z.ft <= 0) { z.face = want; z.ft = .45; z.wt = 0; }
+  else if ((z.wt += dt) > (run13 ? .06 : .2) && z.ft <= 0) { z.face = want; z.ft = .45; z.wt = 0; }
   z.back = free && f.moving && z.vx * z.face < -15;   // うしろむきに あるく：コマを ぎゃくに おくる
-  const run = free && f.moving && v > 60 && (a === 1 || a === 3 || (a === 2 && toward > -20)), kt = run ? clamp(z.vx / 110, -1, 1) * (a === 3 ? .16 : .24) : 0, ht = run && a !== 3 ? 5 : 0;
-  z.k += (kt - z.k) * Math.min(1, dt * 12); z.hop += (ht - z.hop) * Math.min(1, dt * 12);
   return z;
 }
 // 「！」：あいての 技の はんいに 入って いると きづいた しゅんかん
@@ -12875,8 +12872,7 @@ function drawFighter0(f) {
   const fly = hovers(f), wing = fly && flaps(f), mv = fly && f.moving && ['free', 'act'].includes(f.state), bob = DM.sin(B.t * (mv ? (wing ? 9 : 5) : 3.2) + f.side * 1.7);
   if (fly) oy = -Math.round(26 * bodySz(f.sp) + bob * (mv ? 6 : 4));
   if (f.hop && (f.state === 'dash' || f.rw)) oy -= Math.round(f.hop);
-  const vz = f.isClone ? f.vz : bodyVis(f), lean = vz && Math.abs(vz.k) > .02 ? vz.k : 0;
-  if (vz && vz.hop > .5 && !fly) oy -= Math.round(vz.hop * Math.abs(DM.sin(f.walk * RUN_FPS * Math.PI / 2)));   // はしる：はずむ
+  const vz = f.isClone ? f.vz : bodyVis(f);
   if (fly && f.state === 'free' || mv) {   // はばたき：たてに すばやく のびちぢみ／ただよう：ゆっくり ゆれる
     const fl = wing ? DM.sin(B.t * (mv ? 24 : 12) + f.side) : DM.sin(B.t * 4 + f.side);
     sy *= 1 + fl * (wing ? (mv ? .07 : .035) : .03); sx *= 1 - fl * (wing ? (mv ? .04 : .02) : .015);
@@ -12913,7 +12909,7 @@ function drawFighter0(f) {
   let qx = 0, qy = 0; const qk = f.state === 'wind' && f.cur && f.cur.wind < .26 && f.cur.m.k !== 'self' && isDamaging(f.cur.m) ? clamp(f.cur.t / f.cur.wind, 0, 1) : 0;   // よびどうさ：うしろに ひいて ちぢむ
   if (qk) { const e = DM.sin(qk * Math.PI / 2); qx = -DM.cos(f.cur.ang) * 8 * e; qy = -DM.sin(f.cur.ang) * 3 * e; sy *= 1 - .1 * e; sx *= 1 + .07 * e; }
   if (bone) drawBoned(litImg(img, fface), f, f.x + qx, f.y + 3 + oy + qy + warpU * 10, fface, ms, alpha, sx, sy, fly);
-  else drawSprite(litImg(img, fface), f.x + qx, f.y + 3 + oy + qy + warpU * 10, fface, ms, alpha, sx, sy, lean);
+  else drawSprite(litImg(img, fface), f.x + qx, f.y + 3 + oy + qy + warpU * 10, fface, ms, alpha, sx, sy);
   if (qk > .35) { const c = TYPES[f.cur.m.t] ? TYPES[f.cur.m.t].c : '#ffffff', g = (qk - .35) / .65, R = 7 + 12 * g, gx = f.x + qx + DM.cos(f.cur.ang) * img0.width * ms * .36, gy = f.y + oy + qy - img0.height * ms * .5;   // きらっ：うつ まえの あいず
     ctx.save(); ctx.globalAlpha = .9 * DM.sin(g * Math.PI * .5 + .3); ctx.translate(gx, gy); ctx.rotate(B.t * 3); ctx.fillStyle = c; ctx.beginPath(); for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, r = i % 2 ? R * .28 : R; ctx.lineTo(DM.cos(a) * r, DM.sin(a) * r); } ctx.fill();
     ctx.fillStyle = '#ffffff'; ctx.beginPath(); for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, r = i % 2 ? R * .14 : R * .55; ctx.lineTo(DM.cos(a) * r, DM.sin(a) * r); } ctx.fill(); ctx.restore(); }
